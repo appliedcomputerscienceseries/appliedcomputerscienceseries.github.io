@@ -315,6 +315,17 @@
             </td>
           </tr>
           <tr>
+            <td data-label="Speaker">Luc Berger-Vergiat</td>
+            <td data-label="Title">
+              <a href="#50"
+                >Kokkos Kernels: math libraries of the Kokkos Ecosystem
+              </a>
+            </td>
+            <td data-label="Date">
+              <time datetime="2026-12-09">12/03/2026</time>
+            </td>
+          </tr>
+          <tr>
             <td data-label="Speaker">Fergus Baker</td>
             <td data-label="Title">
               <a href="#47"
@@ -961,6 +972,88 @@
         Laboratory (LANL) Collaboration Plan to support collaborative research.
         She is an active team member of IEEE ComSoc Young Professionals,
         AnitaB.org, WiCyS, and also co-chair of the N2Women fellowship.
+      </p>
+
+      <h3 id="50" tabindex="-1">
+        Kokkos Kernels: math libraries of the Kokkos Ecosystem
+      </h3>
+      Speaker: Luc Berger-Vergiat<br />
+      Sandia National Laboratory<br /><br />
+
+      <h4>Abstract</h4>
+      <div>
+        Kokkos Kernels implements math algorithms commonly used by computational
+        science libraries and applications with the Kokkos programming. These
+        implementations also leverage vendor libraries, when possible, to
+        improve performance and interoperability. The library currently supports
+        algorithms in the broad categories of
+        <ul>
+          <li>
+            <strong>BLAS</strong>
+            <ul>
+              <li>Most general and symmetric matrix kernels are supported.</li>
+              <li>Packed and banded algorithms are not yet supported.</li>
+            </ul>
+          </li>
+
+          <li><strong>LAPACK</strong></li>
+
+          <li>
+            <strong>Batch</strong>
+            <ul>
+              <li>
+                Dense BLAS/LAPACK algorithms that can be called on small
+                matrices of different sizes within parallel patterns.
+              </li>
+              <li>
+                Sparse support for a small subset of solvers: CG, GMRES, and
+                Jacobi on
+                <code>CrsMatrix</code>.
+              </li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>Graph</strong>
+            <ul>
+              <li>Coloring, coarsening, reordering, and partitioning.</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>Sparse</strong>
+            <ul>
+              <li>Support for CSR, BSR, and SELL matrix formats.</li>
+              <li>CG and GMRES solvers.</li>
+              <li>Jacobi, Gauss–Seidel, and ILU preconditioners.</li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>ODE</strong>
+            <ul>
+              <li>
+                Adaptive explicit Runge–Kutta methods within parallel patterns.
+              </li>
+              <li>
+                Time- and order-adaptive BDF methods within parallel patterns.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <h4>Bio</h4>
+      <p>
+        Luc Berger-Vergiat is a principal member of the technical staff at
+        Sandia National Laboratories, he co-leads the Kokkos project and is the
+        maintainer of the Kokkos Kernels library. His work focuses on
+        performance portable mathematical kernels on node and at scale for
+        scientific computing applications. He also collaborates with vendors to
+        promote scientific computing workloads and co-design efficient solutions
+        to support them. He also explores new architectures such as dataflow
+        accelerators and reconfigurable hardware. He is a member of the special
+        interest group on high-performance computing of RISC-V.
       </p>
 
       <h3 id="47" tabindex="-1">
